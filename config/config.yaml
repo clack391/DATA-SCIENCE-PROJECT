@@ -1,0 +1,26 @@
+cities:
+  - name: New York
+    station_id: GHCND:USW00094728
+    region: NYIS
+  - name: Chicago
+    station_id: GHCND:USW00094846
+    region: PJM
+  - name: Houston
+    station_id: GHCND:USW00012960
+    region: ERCO
+  - name: Phoenix
+    station_id: GHCND:USW00023183
+    region: AZPS
+  - name: Seattle
+    station_id: GHCND:USW00024233
+    region: CISO
+
+# city_coords = {
+#     "new_york": {"lat": 40.7128, "lon": -74.0060},
+#     "chicago":  {"lat": 41.8781, "lon": -87.6298},
+#     "houston":  {"lat": 29.7604, "lon": -95.3698},
+#     "phoenix":  {"lat": 33.4484, "lon": -112.0740},
+#     "seattle":  {"lat": 47.6062, "lon": -122.3321},
+# }
+
+

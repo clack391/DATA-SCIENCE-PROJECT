@@ -1,0 +1,167 @@
+{
+  "chicago": {
+    "missing_weather": {
+      "date": 0,
+      "TMAX": 0,
+      "TMIN": 0
+    },
+    "missing_energy": {
+      "date": 0,
+      "respondent": 0,
+      "respondent-name": 0,
+      "type": 0,
+      "type-name": 0,
+      "timezone": 0,
+      "timezone-description": 0,
+      "demand": 0,
+      "value-units": 0
+    },
+    "outliers_weather": {
+      "TMAX>130": 0,
+      "TMIN<-50": 0
+    },
+    "outliers_energy": {
+      "demand<0": 0
+    },
+    "freshness_weather": {
+      "latest": "2025-08-10",
+      "days_old": 3
+    },
+    "freshness_energy": {
+      "latest": "2025-08-12",
+      "days_old": 1
+    }
+  },
+  "new_york": {
+    "missing_weather": {
+      "date": 0,
+      "TMAX": 0,
+      "TMIN": 0
+    },
+    "missing_energy": {
+      "date": 0,
+      "respondent": 0,
+      "respondent-name": 0,
+      "type": 0,
+      "type-name": 0,
+      "timezone": 0,
+      "timezone-description": 0,
+      "demand": 0,
+      "value-units": 0
+    },
+    "outliers_weather": {
+      "TMAX>130": 0,
+      "TMIN<-50": 0
+    },
+    "outliers_energy": {
+      "demand<0": 437
+    },
+    "freshness_weather": {
+      "latest": "2025-08-10",
+      "days_old": 3
+    },
+    "freshness_energy": {
+      "latest": "2025-08-12",
+      "days_old": 1
+    }
+  },
+  "phoenix": {
+    "missing_weather": {
+      "date": 0,
+      "TMAX": 0,
+      "TMIN": 0
+    },
+    "missing_energy": {
+      "date": 0,
+      "respondent": 0,
+      "respondent-name": 0,
+      "type": 0,
+      "type-name": 0,
+      "timezone": 0,
+      "timezone-description": 0,
+      "demand": 0,
+      "value-units": 0
+    },
+    "outliers_weather": {
+      "TMAX>130": 0,
+      "TMIN<-50": 0
+    },
+    "outliers_energy": {
+      "demand<0": 396
+    },
+    "freshness_weather": {
+      "latest": "2025-08-10",
+      "days_old": 3
+    },
+    "freshness_energy": {
+      "latest": "2025-08-12",
+      "days_old": 1
+    }
+  },
+  "houston": {
+    "missing_weather": {
+      "date": 0,
+      "TMAX": 0,
+      "TMIN": 0
+    },
+    "missing_energy": {
+      "date": 0,
+      "respondent": 0,
+      "respondent-name": 0,
+      "type": 0,
+      "type-name": 0,
+      "timezone": 0,
+      "timezone-description": 0,
+      "demand": 0,
+      "value-units": 0
+    },
+    "outliers_weather": {
+      "TMAX>130": 0,
+      "TMIN<-50": 0
+    },
+    "outliers_energy": {
+      "demand<0": 291
+    },
+    "freshness_weather": {
+      "latest": "2025-08-10",
+      "days_old": 3
+    },
+    "freshness_energy": {
+      "latest": "2025-08-12",
+      "days_old": 1
+    }
+  },
+  "seattle": {
+    "missing_weather": {
+      "date": 0,
+      "TMAX": 0,
+      "TMIN": 0
+    },
+    "missing_energy": {
+      "date": 0,
+      "respondent": 0,
+      "respondent-name": 0,
+      "type": 0,
+      "type-name": 0,
+      "timezone": 0,
+      "timezone-description": 0,
+      "demand": 0,
+      "value-units": 0
+    },
+    "outliers_weather": {
+      "TMAX>130": 0,
+      "TMIN<-50": 0
+    },
+    "outliers_energy": {
+      "demand<0": 450
+    },
+    "freshness_weather": {
+      "latest": "2025-08-10",
+      "days_old": 3
+    },
+    "freshness_energy": {
+      "latest": "2025-08-12",
+      "days_old": 1
+    }
+  }
+}
